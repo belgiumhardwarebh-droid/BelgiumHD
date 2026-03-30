@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - BelgiumHardware</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <nav>
+    <a href="index.html" class="logo-container">
+      <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="#00f5d4" stroke-width="1.5"/>
+        <rect x="10" y="10" width="12" height="12" rx="2" fill="none" stroke="#7c3aed" stroke-width="1"/>
+        <text x="16" y="22" font-family="Syne, sans-serif" font-size="8" font-weight="bold" fill="#00f5d4" text-anchor="middle">
+          BH
+        </text>
+        <rect x="14" y="0" width="2" height="3" fill="#00f5d4"/>
+        <rect x="22" y="0" width="2" height="3" fill="#7c3aed"/>
+        <rect x="14" y="37" width="2" height="3" fill="#7c3aed"/>
+        <rect x="22" y="37" width="2" height="3" fill="#f72585"/>
+        <rect x="0" y="14" width="3" height="2" fill="#f72585"/>
+        <rect x="0" y="22" width="3" height="2" fill="#00f5d4"/>
+        <rect x="37" y="14" width="3" height="2" fill="#7c3aed"/>
+        <rect x="37" y="22" width="3" height="2" fill="#f72585"/>
+      </svg>
+      <span class="logo-text">BELGIUM HARDWARE</span>
+    </a>
+    
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="boutique.html">Boutique</a></li>
+      <li><a href="reparation.html">Réparation</a></li>
+      <li><a href="sur-mesure.html">PC Sur Mesure</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+      <li><a href="recrutement.html">Recrutement</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    
+    <a href="contact.html" class="btn-devis">Devis gratuit</a>
+    
+    <button class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    <!-- ============ PAGE HEADER ============ -->
+    <section style="padding-bottom: 0; text-align: center;">
+      <h1 style="color: #e0e0ff; margin-bottom: 1rem;">Contactez-nous</h1>
+      <p style="font-size: 1.1rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;">Une question ? Un projet informatique ? Besoin d'un devis ? Notre équipe est à votre écoute et répondra rapidement à votre demande.</p>
+    </section>
+
+    <!-- ============ CONTACT INFO & FORM ============ -->
+    <section>
+      <div class="location-section">
+        <!-- Info Column -->
+        <div class="location-info">
+          <h3>📍 Nos coordonnées</h3>
+          
+          <div class="location-item">
+            <strong>Adresse</strong>
+            <p>33 Rue de l'Ecole<br>5150 Floreffe<br>Région Wallonne<br>Belgique</p>
+          </div>
+          
+          <div class="location-item">
+            <strong>Email</strong>
+            <p><a href="mailto:belgiumhardwarebh@gmail.com" style="color: var(--cyan); text-decoration: none; font-weight: 600;">belgiumhardwarebh@gmail.com</a></p>
+          </div>
+          
+          <div class="location-item">
+            <strong>Téléphone</strong>
+            <p><a href="tel:+3271234567" style="color: var(--cyan); text-decoration: none; font-weight: 600;">+32 7 12 34 567</a></p>
+          </div>
+          
+          <div class="location-item">
+            <strong>Horaires d'ouverture</strong>
+            <p>Lun-Ven : 09:00 - 18:00<br>Sam : 10:00 - 16:00<br>Dim : Fermé</p>
+          </div>
+
+          <div class="location-item">
+            <strong>Réparations urgentes</strong>
+            <p>Pour les urgences, appelez directement. Diagnostic gratuit sur rendez-vous.</p>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div style="background: var(--card-bg); padding: 2rem; border-radius: 12px; border: 1px solid var(--border-color);">
+          <h3 style="color: var(--text-light); margin-bottom: 1.5rem;">Formulaire de contact</h3>
+          <form>
+            <div class="form-group">
+              <label for="contact-nom">Nom *</label>
+              <input type="text" id="contact-nom" name="nom" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-prenom">Prénom *</label>
+              <input type="text" id="contact-prenom" name="prenom" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email *</label>
+              <input type="email" id="contact-email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Téléphone (optionnel)</label>
+              <input type="tel" id="contact-phone" name="telephone">
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Sujet *</label>
+              <select id="contact-subject" name="sujet" required>
+                <option value="">-- Sélectionner un sujet --</option>
+                <option value="reparation">Demande de réparation</option>
+                <option value="devis-pmesure">Devis PC sur mesure</option>
+                <option value="question-produit">Question sur un produit</option>
+                <option value="collaboration">Proposition de collaboration</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message *</label>
+              <textarea id="contact-message" name="message" required placeholder="Décrivez votre demande en détail..."></textarea>
+            </div>
+            <button type="submit">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MAP ============ -->
+    <section style="padding-top: 2rem;">
+      <h2 style="text-align: center; margin-bottom: 2rem;">Notre localisation</h2>
+      <div class="map-container" style="height: 500px;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2532.0638427686486!2d4.6849!3d50.3231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c3f5e5e5e5e5e5%3A0x3f3f3f3f3f3f3f3f!2s33%20Rue%20de%20l'Ecole%2C%205150%20Floreffe!5e0!3m2!1sfr!2sbe!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- ============ FAQ SECTION ============ -->
+    <section>
+      <h2 style="text-align: center; margin-bottom: 2rem;">Questions fréquentes</h2>
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <h3 style="color: var(--text-light); font-size: 1.2rem;">Quel est leur délai de réparation ?</h3>
+          <p style="color: var(--text-muted);">La plupart des réparations sont effectuées en 24-48 heures. Certains cas complexes peuvent prendre 1-2 semaines. Un devis sera fourni avant travaux.</p>
+        </div>
+        
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <h3 style="color: var(--text-light); font-size: 1.2rem;">Proposez-vous un service de livraison ?</h3>
+          <p style="color: var(--text-muted);">Oui ! Livraison gratuite en Wallonie pour les achats en boutique (min 300€). Installation possible sur demande (+49€).</p>
+        </div>
+        
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <h3 style="color: var(--text-light); font-size: 1.2rem;">Avez-vous des garanties ?</h3>
+          <p style="color: var(--text-muted);">Tous nos travaux sont garantis 1 an minimum. Les composants vendus séparément conservent leur garantie constructeur.</p>
+        </div>
+        
+        <div class="card" style="margin-bottom: 1.5rem;">
+          <h3 style="color: var(--text-light); font-size: 1.2rem;">Comment commander en ligne ?</h3>
+          <p style="color: var(--text-muted);">Notre site présente nos produits, mais les commandes doivent passer par email ou téléphone. Contactez-nous pour un devis détaillé.</p>
+        </div>
+        
+        <div class="card">
+          <h3 style="color: var(--text-light); font-size: 1.2rem;">Acceptez-vous les reprise d'ancien matériel ?</h3>
+          <p style="color: var(--text-muted);">Oui ! Nous acceptons les reprises d'ancien PC, composants et matériel informatique. Une évaluation de reprise sera proposée.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section>
+      <div class="cta-section">
+        <h2>Prêt à commencer ?</h2>
+        <p>Que ce soit pour une réparation urgente, un devis sur mesure, ou une simple question, nous sommes là pour vous aider !</p>
+        <a href="mailto:belgiumhardwarebh@gmail.com" class="btn-primary">Envoyer un email</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>BelgiumHardware</h4>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">PC sur mesure · Réparation · Vente</p>
+      </div>
+      <div class="footer-section">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="reparation.html">Réparation</a></li>
+          <li><a href="sur-mesure.html">PC Sur Mesure</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="recrutement.html">Recrutement</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <ul>
+          <li style="color: var(--text-muted);">📍 33 Rue de l'Ecole</li>
+          <li style="color: var(--text-muted);">Floreffe, Région Wallonne</li>
+          <li style="color: var(--text-muted);">Belgique</li>
+          <li><a href="mailto:belgiumhardwarebh@gmail.com">✉️ belgiumhardwarebh@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BelgiumHardware — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

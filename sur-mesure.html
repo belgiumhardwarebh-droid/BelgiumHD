@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PC Sur Mesure - BelgiumHardware</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <nav>
+    <a href="index.html" class="logo-container">
+      <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="#00f5d4" stroke-width="1.5"/>
+        <rect x="10" y="10" width="12" height="12" rx="2" fill="none" stroke="#7c3aed" stroke-width="1"/>
+        <text x="16" y="22" font-family="Syne, sans-serif" font-size="8" font-weight="bold" fill="#00f5d4" text-anchor="middle">
+          BH
+        </text>
+        <rect x="14" y="0" width="2" height="3" fill="#00f5d4"/>
+        <rect x="22" y="0" width="2" height="3" fill="#7c3aed"/>
+        <rect x="14" y="37" width="2" height="3" fill="#7c3aed"/>
+        <rect x="22" y="37" width="2" height="3" fill="#f72585"/>
+        <rect x="0" y="14" width="3" height="2" fill="#f72585"/>
+        <rect x="0" y="22" width="3" height="2" fill="#00f5d4"/>
+        <rect x="37" y="14" width="3" height="2" fill="#7c3aed"/>
+        <rect x="37" y="22" width="3" height="2" fill="#f72585"/>
+      </svg>
+      <span class="logo-text">BELGIUM HARDWARE</span>
+    </a>
+    
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="boutique.html">Boutique</a></li>
+      <li><a href="reparation.html">Réparation</a></li>
+      <li><a href="sur-mesure.html">PC Sur Mesure</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+      <li><a href="recrutement.html">Recrutement</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    
+    <a href="contact.html" class="btn-devis">Devis gratuit</a>
+    
+    <button class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    <!-- ============ PAGE HEADER ============ -->
+    <section style="padding-bottom: 0; text-align: center;">
+      <h1 style="color: #e0e0ff; margin-bottom: 1rem;">PC Sur Mesure</h1>
+      <p style="font-size: 1.1rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;">Vous avez besoin d'un PC spécifique ? Nous créons la configuration parfaite adaptée à votre usage et votre budget. De la consultation aux tests finaux, nous gérons tout pour vous.</p>
+    </section>
+
+    <!-- ============ PROCESS STEPS ============ -->
+    <section>
+      <h2>Notre processus</h2>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h4>Consultation</h4>
+          <p>Nous écoutons vos besoins : travail, gaming, montage vidéo ? On évalue votre usage exact.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h4>Choix des composants</h4>
+          <p>Sélection des pièces optimales pour votre cas d'usage, toujours au meilleur rapport qualité/prix.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h4>Assemblage</h4>
+          <p>Montage professionnel, application de pâte thermique, installation boïtier et câblage optimisé.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h4>Tests & Optimisation</h4>
+          <p>Tests de stabilité, benchmarks, installation Windows et logiciels. Ajustements thermiques.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONFIGURATIONS PREDEFINIS ============ -->
+    <section>
+      <h2>Configurations proposées</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+        
+        <div class="config-card">
+          <div class="config-title">💼 Bureautique</div>
+          <div class="config-price">599€</div>
+          <ul class="config-specs">
+            <li>Intel Core i3-12100</li>
+            <li>8 GB RAM DDR4</li>
+            <li>256 GB SSD NVMe</li>
+            <li>Carte Mère H610</li>
+            <li>Alimentation 400W</li>
+            <li>Boîtier silencieux</li>
+          </ul>
+          <button class="btn-primary">Détails</button>
+        </div>
+
+        <div class="config-card">
+          <div class="config-title">🎮 Gaming Entrée</div>
+          <div class="config-price">1.199€</div>
+          <ul class="config-specs">
+            <li>Intel Core i5-12400</li>
+            <li>16 GB RAM DDR4</li>
+            <li>512 GB SSD NVMe</li>
+            <li>RTX 3060 12GB GDDR6</li>
+            <li>Alimentation 650W Gold</li>
+            <li>Boîtier avec airflow</li>
+          </ul>
+          <button class="btn-primary">Détails</button>
+        </div>
+
+        <div class="config-card">
+          <div class="config-title">🎮 Gaming Haut Gamme</div>
+          <div class="config-price">2.499€</div>
+          <ul class="config-specs">
+            <li>Intel Core i7-12700K</li>
+            <li>32 GB RAM DDR5</li>
+            <li>1 TB SSD NVMe M.2</li>
+            <li>RTX 4080 Super 12GB</li>
+            <li>Alimentation 850W Platinum</li>
+            <li>Boîtier RGB + Watercooler</li>
+          </ul>
+          <button class="btn-primary">Détails</button>
+        </div>
+
+        <div class="config-card">
+          <div class="config-title">🖥️ Workstation Pro</div>
+          <div class="config-price">3.999€</div>
+          <ul class="config-specs">
+            <li>Intel Core i9-13900K</li>
+            <li>64 GB RAM DDR5 (2x32)</li>
+            <li>2 TB SSD NVMe (RAID 0)</li>
+            <li>RTX 4090 24GB GDDR6X</li>
+            <li>Alimentation 1000W Titanium</li>
+            <li>Refroidissement liquide 360mm</li>
+          </ul>
+          <button class="btn-primary">Détails</button>
+        </div>
+
+        <div class="config-card">
+          <div class="config-title">🎬 Montage Vidéo 4K</div>
+          <div class="config-price">2.799€</div>
+          <ul class="config-specs">
+            <li>AMD Ryzen 9 7900X</li>
+            <li>48 GB RAM DDR5</li>
+            <li>2 TB SSD + 4TB HDD</li>
+            <li>RTX 4070 Super 12GB</li>
+            <li>Alimentation 800W Gold</li>
+            <li>Refroidissement AIO 240mm</li>
+          </ul>
+          <button class="btn-primary">Détails</button>
+        </div>
+
+        <div class="config-card">
+          <div class="config-title">🎓 Streaming / Gaming</div>
+          <div class="config-price">1.899€</div>
+          <ul class="config-specs">
+            <li>Intel Core i7-12700 (non-K)</li>
+            <li>32 GB RAM DDR4</li>
+            <li>1 TB SSD NVMe</li>
+            <li>RTX 3070 Ti</li>
+            <li>Alimentation 750W Gold</li>
+            <li>Boîtier avec bon airflow</li>
+          </ul>
+          <button class="btn-primary">Détails</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORM ============ -->
+    <section>
+      <h2>Demander votre PC sur mesure</h2>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">
+        Décrivez votre besoin exact et notre équipe vous proposera la meilleure configuration. Devis gratuit !
+      </p>
+      
+      <form>
+        <div class="form-group">
+          <label for="custom-name">Nom complet *</label>
+          <input type="text" id="custom-name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="custom-email">Email *</label>
+          <input type="email" id="custom-email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="custom-usage">Usage prévu *</label>
+          <select id="custom-usage" name="usage" required>
+            <option value="">-- Sélectionner un usage --</option>
+            <option value="bureau">Bureautique / Productivity</option>
+            <option value="gaming-entry">Gaming Entrée de gamme</option>
+            <option value="gaming-haut">Gaming Haut Gamme</option>
+            <option value="montage">Montage Vidéo / Photo</option>
+            <option value="streaming">Streaming / Content Creation</option>
+            <option value="workstation">Workstation / Développement</option>
+            <option value="autre">Autre usage</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="custom-budget">Budget envisagé *</label>
+          <select id="custom-budget" name="budget" required>
+            <option value="">-- Sélectionner un budget --</option>
+            <option value="500-1000">500€ - 1000€</option>
+            <option value="1000-1500">1000€ - 1500€</option>
+            <option value="1500-2500">1500€ - 2500€</option>
+            <option value="2500-4000">2500€ - 4000€</option>
+            <option value="4000+">4000€+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="custom-desc">Détails additionnels</label>
+          <textarea id="custom-desc" name="details" placeholder="Précisions supplémentaires sur vos besoins, préférences marques, périphériques, etc."></textarea>
+        </div>
+        <button type="submit">Demander un devis</button>
+      </form>
+    </section>
+
+    <!-- ============ WHY CUSTOM ============ -->
+    <section>
+      <h2>Pourquoi un PC sur mesure ?</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">💰</div>
+          <h4>Optimisé au budget</h4>
+          <p>Chaque euro dépensé compte. Nous maximisons les performances pour votre budget exact.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">⚙️</div>
+          <h4>Parfait pour votre usage</h4>
+          <p>PC gaming ? Montage vidéo ? On adapte chaque composant à votre cas d'usage spécifique.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">✅</div>
+          <h4>Testé & Garanti</h4>
+          <p>Chaque PC est testé en atelier. Vous bénéficiez d'une garantie constructeur complète.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🚀</div>
+          <h4>Livraison rapide</h4>
+          <p>Délais courts (3-7 jours). Livraison gratuite en Wallonie, installation possible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section>
+      <div class="cta-section">
+        <h2>Besoin de conseils ?</h2>
+        <p>Nos experts sont à votre disposition pour discuter de votre projet et vous recommander la meilleure solution.</p>
+        <a href="contact.html" class="btn-primary">Nous contacter</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>BelgiumHardware</h4>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">PC sur mesure · Réparation · Vente</p>
+      </div>
+      <div class="footer-section">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="reparation.html">Réparation</a></li>
+          <li><a href="sur-mesure.html">PC Sur Mesure</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="recrutement.html">Recrutement</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <ul>
+          <li style="color: var(--text-muted);">📍 33 Rue de l'Ecole</li>
+          <li style="color: var(--text-muted);">Floreffe, Région Wallonne</li>
+          <li style="color: var(--text-muted);">Belgique</li>
+          <li><a href="mailto:belgiumhardwarebh@gmail.com">✉️ belgiumhardwarebh@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BelgiumHardware — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

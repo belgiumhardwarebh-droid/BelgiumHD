@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique - BelgiumHardware</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <nav>
+    <a href="index.html" class="logo-container">
+      <svg class="logo-svg" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="#00f5d4" stroke-width="1.5"/>
+        <rect x="10" y="10" width="12" height="12" rx="2" fill="none" stroke="#7c3aed" stroke-width="1"/>
+        <text x="16" y="22" font-family="Syne, sans-serif" font-size="8" font-weight="bold" fill="#00f5d4" text-anchor="middle">
+          BH
+        </text>
+        <rect x="14" y="0" width="2" height="3" fill="#00f5d4"/>
+        <rect x="22" y="0" width="2" height="3" fill="#7c3aed"/>
+        <rect x="14" y="37" width="2" height="3" fill="#7c3aed"/>
+        <rect x="22" y="37" width="2" height="3" fill="#f72585"/>
+        <rect x="0" y="14" width="3" height="2" fill="#f72585"/>
+        <rect x="0" y="22" width="3" height="2" fill="#00f5d4"/>
+        <rect x="37" y="14" width="3" height="2" fill="#7c3aed"/>
+        <rect x="37" y="22" width="3" height="2" fill="#f72585"/>
+      </svg>
+      <span class="logo-text">BELGIUM HARDWARE</span>
+    </a>
+    
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="boutique.html">Boutique</a></li>
+      <li><a href="reparation.html">Réparation</a></li>
+      <li><a href="sur-mesure.html">PC Sur Mesure</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+      <li><a href="recrutement.html">Recrutement</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    
+    <a href="contact.html" class="btn-devis">Devis gratuit</a>
+    
+    <button class="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    <!-- ============ PAGE HEADER ============ -->
+    <section style="padding-bottom: 0; text-align: center;">
+      <h1 style="color: #e0e0ff; margin-bottom: 1rem;">Notre Boutique</h1>
+      <p style="font-size: 1.1rem; color: var(--text-muted); max-width: 600px; margin: 0 auto;">Découvrez notre sélection de PC Gaming, Bureautique, et composants premium à prix compétitif.</p>
+    </section>
+
+    <!-- ============ FILTERS ============ -->
+    <section style="padding-top: 2rem; padding-bottom: 0;">
+      <div class="filter-buttons">
+        <button class="filter-btn" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="pc">PC Complets</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="bureautique">Bureautique</button>
+        <button class="filter-btn" data-filter="composants">Composants</button>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS GRID ============ -->
+    <section>
+      <div class="products-grid">
+        <!-- PC Gaming -->
+        <div class="product-card" data-category="gaming">
+          <div class="product-image">
+            🎮
+            <span class="product-badge">Populaire</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">PC Gaming</div>
+            <div class="product-name">Gaming Beast 3060</div>
+            <div class="product-desc">RTX 3060, Intel i7-12700K, 32GB RAM, 1TB SSD</div>
+            <div class="product-footer">
+              <div class="product-price">1.899€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PC Gaming Haut Gamme -->
+        <div class="product-card" data-category="gaming">
+          <div class="product-image">
+            🎮
+            <span class="product-badge">Premium</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">PC Gaming</div>
+            <div class="product-name">Elite Gaming 4090</div>
+            <div class="product-desc">RTX 4090, Intel i9-13900K, 64GB RAM, 2TB SSD</div>
+            <div class="product-footer">
+              <div class="product-price">4.299€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PC Gaming Entrée Gamme -->
+        <div class="product-card" data-category="gaming">
+          <div class="product-image">
+            🎮
+            <span class="product-badge">Nouvelle</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">PC Gaming</div>
+            <div class="product-name">Gaming Start 1650</div>
+            <div class="product-desc">RTX 1650, Intel i5-12400, 16GB RAM, 512GB SSD</div>
+            <div class="product-footer">
+              <div class="product-price">799€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PC Bureautique -->
+        <div class="product-card" data-category="bureautique">
+          <div class="product-image">
+            💻
+          </div>
+          <div class="product-info">
+            <div class="product-category">PC Bureautique</div>
+            <div class="product-name">Office Pro</div>
+            <div class="product-desc">Intel i5, 16GB RAM, 512GB SSD, Windows 11</div>
+            <div class="product-footer">
+              <div class="product-price">549€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PC Bureautique Compact -->
+        <div class="product-card" data-category="bureautique">
+          <div class="product-image">
+            💻
+          </div>
+          <div class="product-info">
+            <div class="product-category">PC Bureautique</div>
+            <div class="product-name">Office Compact</div>
+            <div class="product-desc">Intel i3, 8GB RAM, 256GB SSD, Très compact</div>
+            <div class="product-footer">
+              <div class="product-price">349€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PC Workstation -->
+        <div class="product-card" data-category="pc">
+          <div class="product-image">
+            🖥️
+            <span class="product-badge">Premium</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">PC Complets</div>
+            <div class="product-name">Workstation Pro 3D</div>
+            <div class="product-desc">RTX 4080, Intel Xeon, 128GB RAM, 4TB SSD</div>
+            <div class="product-footer">
+              <div class="product-price">6.999€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RAM -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">RAM Corsair 32GB</div>
+            <div class="product-desc">DDR5 6000MHz, haute performance</div>
+            <div class="product-footer">
+              <div class="product-price">189€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SSD -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">SSD Samsung 1TB</div>
+            <div class="product-desc">970 EVO Plus, NVMe ultra-rapide</div>
+            <div class="product-footer">
+              <div class="product-price">89€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- GPU -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+            <span class="product-badge">Stock</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">RTX 4070 12GB</div>
+            <div class="product-desc">Carte graphique NVIDIA dernière génération</div>
+            <div class="product-footer">
+              <div class="product-price">599€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Processeur -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">Intel Core i9-13900K</div>
+            <div class="product-desc">24 cœurs, 5.8GHz Turbo Boost</div>
+            <div class="product-footer">
+              <div class="product-price">589€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte Mère -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">MSI Z790 Motherboard</div>
+            <div class="product-desc">Socket LGA1700, PCIe 5.0</div>
+            <div class="product-footer">
+              <div class="product-price">299€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alimentation -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">Alimentation 1000W 80+ Gold</div>
+            <div class="product-desc">Corsair RM1000, modulaire, garantie 10 ans</div>
+            <div class="product-footer">
+              <div class="product-price">189€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Watercooler -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+            <span class="product-badge">Nouvelle</span>
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">Watercooler AIO 360mm</div>
+            <div class="product-desc">Refroidissement liquide intégré haute performance</div>
+            <div class="product-footer">
+              <div class="product-price">149€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Boîtier -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">Boîtier Silence + RGB</div>
+            <div class="product-desc">Tempered Glass, ventilation optimale</div>
+            <div class="product-footer">
+              <div class="product-price">119€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RAM 16GB -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">RAM Kingston 16GB</div>
+            <div class="product-desc">DDR4 3200MHz CAS 16</div>
+            <div class="product-footer">
+              <div class="product-price">99€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SSD Petit -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">SSD Kingston 500GB</div>
+            <div class="product-desc">A3000, vitesse lecture 3000MB/s</div>
+            <div class="product-footer">
+              <div class="product-price">39€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ventilateurs -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">Ventilateurs Noctua 120mm</div>
+            <div class="product-desc">Pack de 3, ultra silencieux</div>
+            <div class="product-footer">
+              <div class="product-price">49€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Câbles -->
+        <div class="product-card" data-category="composants">
+          <div class="product-image">
+            🧩
+          </div>
+          <div class="product-info">
+            <div class="product-category">Composants</div>
+            <div class="product-name">Kit Câbles Modularisés</div>
+            <div class="product-desc">Gestion optimale des câbles, design</div>
+            <div class="product-footer">
+              <div class="product-price">29€</div>
+              <button class="btn-add">Ajouter</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section>
+      <div class="cta-section">
+        <h2>Besoin d'un PC personnalisé ?</h2>
+        <p>Nous créons des configurations sur mesure adaptées à votre budget et vos besoins.</p>
+        <a href="sur-mesure.html" class="btn-primary">Demander un PC sur mesure</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>BelgiumHardware</h4>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">PC sur mesure · Réparation · Vente</p>
+      </div>
+      <div class="footer-section">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="reparation.html">Réparation</a></li>
+          <li><a href="sur-mesure.html">PC Sur Mesure</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="recrutement.html">Recrutement</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <ul>
+          <li style="color: var(--text-muted);">📍 33 Rue de l'Ecole</li>
+          <li style="color: var(--text-muted);">Floreffe, Région Wallonne</li>
+          <li style="color: var(--text-muted);">Belgique</li>
+          <li><a href="mailto:belgiumhardwarebh@gmail.com">✉️ belgiumhardwarebh@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 BelgiumHardware — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
